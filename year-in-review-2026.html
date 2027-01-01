@@ -63,6 +63,17 @@ section[aria-labelledby="next"] .review-f{max-width:188px;margin:12px auto 20px}
   .review-collage-grid img{height:auto}
   .review-paper .review-f{max-width:245px}
 }
+
+/* Past events: compact poster thumbnails that open the original programme. */
+.review-events{display:grid;gap:18px;margin:24px 0}
+.review-event{display:grid;grid-template-columns:minmax(0,1fr) 138px;gap:20px;align-items:start;padding:18px 0;border-top:1px solid var(--line)}
+.review-event h3{margin:4px 0 8px;font-size:1.4rem}
+.review-event p{margin:0;color:var(--ink);font-size:1rem;line-height:1.65}
+.review-event .event-meta{font-size:.78rem;font-weight:700;letter-spacing:.04em;color:var(--green);line-height:1.4}
+.review-event .event-poster{width:100%;max-width:138px;margin:0}
+.review-event .event-poster img{width:100%;height:auto;max-height:207px;object-fit:contain;border:1px solid var(--line);border-radius:4px;background:#fff}
+.review-event .event-poster figcaption{font-size:.72rem;margin-top:6px;text-align:center}
+@media(max-width:520px){.review-event{grid-template-columns:minmax(0,1fr) 96px;gap:12px;padding:14px 0}.review-event .event-poster img{max-height:145px}.review-event h3{font-size:1.22rem}.review-event p{font-size:.94rem}}
 </style>
 </head>
 <body>
@@ -125,8 +136,13 @@ section[aria-labelledby="next"] .review-f{max-width:188px;margin:12px auto 20px}
 </section>
 
 <section class="review-section" aria-labelledby="community">
-<h2 id="community">Sharing our science and making connections</h2>
+<h2 id="community">Events, presentations and connections</h2>
 <p>It was a great year for sharing our research with the wider scientific community. We gave oral presentations at the Organization for Human Brain Mapping (OHBM) meeting, the locus coeruleus (LC) meeting and the Nordic Aging Society meeting. These opportunities to exchange ideas, receive feedback and connect with colleagues are an important part of what makes science so rewarding.</p>
+<div class="review-events">
+<article class="review-event"><div><p class="event-meta"><time datetime="2026-05-29">29 May 2026 · Trondheim</time></p><h3>Brain Organization special lecture series</h3><p>We welcomed Daniel Margulies (University of Oxford), Cindy Lustig (University of Michigan) and Alireza Salami (Karolinska Institute) to Kavli for a special lecture series on brain organization. The talks brought together research on cortical gradients, acetylcholine and cognitive control, and the role of dopamine and brain dynamics in cognitive aging.</p></div><figure class="review-f event-poster"><a href="assets/events-2026-brain-organization.webp" target="_blank" rel="noopener" aria-label="Open the full poster for Brain Organization special lecture series"><img src="assets/events-2026-brain-organization.webp" alt="Brain Organization special lecture series poster with Daniel Margulies, Cindy Lustig and Alireza Salami" width="1365" height="2048" loading="lazy"></a><figcaption><a href="assets/events-2026-brain-organization.webp" target="_blank" rel="noopener">View full poster</a></figcaption></figure></article>
+<article class="review-event"><div><p class="event-meta"><time datetime="2026-07-07">7 July 2026 · FENS Forum, Barcelona</time></p><h3>Blue Networks: the locus coeruleus across the lifespan and species</h3><p>At the FENS Forum in Barcelona, I co-chaired the Blue Networks symposium with Valerio Zerbi and presented our research on age-related changes in locus coeruleus organization and emotional well-being. Joana Braga Peira, Valerio Zerbi and Vincent Breton-Provencher contributed complementary perspectives on LC connectivity, noradrenergic networks and the relationship between receptor expression and behaviour across species.</p></div><figure class="review-f event-poster"><a href="assets/events-2026-fens-blue-networks.webp" target="_blank" rel="noopener" aria-label="Open the full poster for Blue Networks: the locus coeruleus across the lifespan and species"><img src="assets/events-2026-fens-blue-networks.webp" alt="FENS Forum 2026 Blue Networks symposium poster showing chairs Maryam Ziaei and Valerio Zerbi and the four speakers" width="1365" height="2048" loading="lazy"></a><figcaption><a href="assets/events-2026-fens-blue-networks.webp" target="_blank" rel="noopener">View full poster</a></figcaption></figure></article>
+<article class="review-event"><div><p class="event-meta"><time datetime="2026-10-30">30 October 2026 · Trondheim</time></p><h3>NDS seminar: Understanding dementia through human neuroimaging</h3><p>Another highlight was the NDS seminar at the Fred Kavli Building. We heard from Jacob Vogel (Lund University) on advancing dementia neuroimaging with AI and data science, and David Meder (Danish Research Centre for Magnetic Resonance) on linking brain structure, function and clinical symptoms in Parkinson’s disease using 7T MRI. The seminar brought new perspectives to our work on aging and dementia.</p></div><figure class="review-f event-poster"><a href="assets/events-2026-nds-seminar.webp" target="_blank" rel="noopener" aria-label="Open the full poster for NDS seminar: Understanding dementia through human neuroimaging"><img src="assets/events-2026-nds-seminar.webp" alt="NDS Seminar Understanding dementia: the approach of human neuroimaging, featuring Jacob Vogel and David Meder" width="720" height="1040" loading="lazy"></a><figcaption><a href="assets/events-2026-nds-seminar.webp" target="_blank" rel="noopener">View full poster</a></figcaption></figure></article>
+</div>
 <p>A personal highlight was meeting Susan Sara at the locus coeruleus (LC) meeting. Her pioneering work on the noradrenergic system has inspired generations of scientists, including those of us studying the role of this tiny brainstem nucleus in cognition and emotion. It was wonderful to meet her and connect with colleagues who share our curiosity about the LC.</p>
 </section>
 
